@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Відбір студентів"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Оберіть факультет:"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <RadioGroup
+            android:id="@+id/rgFaculty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp">
+
+            <RadioButton
+                android:id="@+id/rbInformatics"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Факультет інформатики"
+                android:layout_marginBottom="12dp" />
+
+            <RadioButton
+                android:id="@+id/rbEconomics"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Факультет економіки"
+                android:layout_marginBottom="12dp" />
+
+            <RadioButton
+                android:id="@+id/rbLaw"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Факультет права"
+                android:layout_marginBottom="12dp" />
+
+            <RadioButton
+                android:id="@+id/rbMedicine"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Факультет медицини" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Оберіть курс:"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <RadioGroup
+            android:id="@+id/rgCourse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp">
+
+            <RadioButton
+                android:id="@+id/rbCourse1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1 курс"
+                android:layout_marginBottom="12dp" />
+
+            <RadioButton
+                android:id="@+id/rbCourse2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2 курс"
+                android:layout_marginBottom="12dp" />
+
+            <RadioButton
+                android:id="@+id/rbCourse3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="3 курс"
+                android:layout_marginBottom="12dp" />
+
+            <RadioButton
+                android:id="@+id/rbCourse4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="4 курс" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnOk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="OK"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnOpen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Відкрити" />
+
+    </LinearLayout>
+</ScrollView>
